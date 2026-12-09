@@ -181,7 +181,6 @@ void potrosnja(racun* head, const char* trazeniArtikl, const char* datumOd, cons
         r = r->next;
     }
 }
-//nisu besplatni
 void freeRacuni(racun* head) {
     racun* currentRacun = head;
     while (currentRacun != NULL) {
